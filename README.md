@@ -3,7 +3,7 @@
 Computer Science student at **EASV, Tønder, Denmark** — graduating January 2027. I build full-stack apps, tinker with embedded hardware, and dig into cybersecurity on the side.
 
 - 🎓 Currently studying Computer Science at EASV/SEA, on track to graduate Jan 2027
-- 💼 Starting an internship (Aug–Oct 2026) in the Southern Jutland/toender area
+- 💼 Completed an internship (Aug–Oct 2026) in the Southern Jutland/Tønder area
 - 🌱 Currently deepening my FastAPI + Angular skills
 - 🔐 Cybersecurity enthusiast — TryHackMe Level 8 (44 rooms completed)
 - 🚀 Long-term dream: inventing things, and I'm endlessly fascinated by the science of time travel
@@ -30,11 +30,14 @@ Computer Science student at **EASV, Tønder, Denmark** — graduating January 20
 **Embedded / IoT**
 ![ESP32](https://img.shields.io/badge/ESP32-000000?style=flat&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 ---
 
 ## 📌 Featured Projects
 
+- **[Pi SD Uploader for Dropbox](https://github.com/shadeisroot/Pi-sd-uploader-dropbox)** — Raspberry Pi appliance: put a camera SD card in and it uploads every photo to Dropbox sorted by shooting date, verifies each file by its content hash, and only then clears the card. Status LEDs, udev + systemd, rclone, one-command install, and end-to-end tests in CI.
 - **[PlantESP32](https://github.com/shadeisroot/Plantesp32)** — ESP32-based automated plant monitor with RS485 Modbus soil sensor, MQTT, FastAPI + MariaDB backend, and a Flutter dashboard.
 - **[RepairOps](https://github.com/shadeisroot/RepairOpsApi)** — C#/ASP.NET Core backend with an Angular frontend for repair management.
 - **RobotBar** — Collaborative robot arm/drinks robot built with URScript + Python.
