@@ -38,6 +38,7 @@ Computer Science student at **EASV, Tønder, Denmark** — graduating January 20
 ## 📌 Featured Projects
 
 - **[Pi SD Uploader for Dropbox](https://github.com/shadeisroot/Pi-sd-uploader-dropbox)** — Raspberry Pi appliance: put a camera SD card in and it uploads every photo and video to Dropbox sorted by shooting date, verifies each file by its content hash, and only then clears the card. Status LEDs, udev + systemd, rclone, one-command install, and end-to-end tests in CI, including on an emulated Raspberry Pi 3.
+- **Fire brigade intranet** — Rails 8 + PostgreSQL intranet for a local fire brigade: call-outs, drills, hours, statistics, crew, and vehicles, with role-based access. Built with Tailwind and Stimulus. Private code.
 - **[pvewatch](https://github.com/shadeisroot/widgetprox)** — Python terminal widget for Proxmox VE: a live, colour-coded table of every LXC container and VM with status, uptime, CPU, and memory. Read-only by design.
 - **[Door Code API](https://github.com/shadeisroot/doorcodeapi)** — FastAPI + PostgreSQL REST API that issues single-use, time-limited door access codes, with JWT-protected code generation and a pytest suite.
 - **[shadeisroot-web](https://github.com/shadeisroot/shadeisroot-web)** — My personal site, in progress: a terminal-style Angular frontend, deployed to my own server with GitHub Actions.
